@@ -4,6 +4,8 @@
 
 ### PrismAI | HackApertus 2026, Basel
 
+Built for **Artificialy's challenge: "To Pay, or Not to Pay, that is the question"**.
+
 AI-powered invoice extraction and payment validation. Apertus reads invoice fields; deterministic rules check them against company records and flag discrepancies.
 
 **My contribution:** Data analysis, an eleven-rule validation engine, VAT reconciliation and reproducible benchmarks. The original ground-truth training benchmark reached **97.20% balanced accuracy**; adding saved VAT residuals reached **100% on the same 400 invoices**. These are training results, separate from the team's **1.00000 public Kaggle score**.
